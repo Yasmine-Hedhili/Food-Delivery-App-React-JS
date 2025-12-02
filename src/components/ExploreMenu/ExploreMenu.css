@@ -30,11 +30,15 @@
 }
 
 .explore-menu-list-item img {
-  width: 7.5vw;
-  min-width: 80px;
+  width: 120px;
+  height: 120px;
+  min-width: 120px;
+  min-height: 120px;
+  object-fit: cover;
   cursor: pointer;
   border-radius: 50%;
   transition: 0.2s ease;
+  display: block;
 }
 
 .explore-menu-list-item p {
@@ -60,5 +64,21 @@
   .explore-menu-text {
     max-width: 100%;
     font-size: 14px;
+  }
+  
+  .explore-menu-list-item img {
+    width: 100px;
+    height: 100px;
+    min-width: 100px;
+    min-height: 100px;
+  }
+}
+
+@media (max-width: 750px) {
+  .explore-menu-list-item img {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    min-height: 80px;
   }
 }

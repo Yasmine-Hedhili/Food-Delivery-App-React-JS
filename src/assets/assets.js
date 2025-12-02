@@ -9,7 +9,6 @@ import menu_4 from './menu_4.png'
 import menu_5 from './menu_5.png'
 import menu_6 from './menu_6.png'
 import menu_7 from './menu_7.png'
-import menu_8 from './menu_8.png'
 
 import food_1 from './food_1.png'
 import food_2 from './food_2.png'
@@ -90,7 +89,7 @@ export const menu_list = [
         menu_image: menu_1
     },
     {
-        menu_name: "Rolls",
+        menu_name: "Pizza",
         menu_image: menu_2
     },
     {
@@ -102,201 +101,218 @@ export const menu_list = [
         menu_image: menu_4
     },
     {
-        menu_name: "Cake",
+        menu_name: "Burgers",
         menu_image: menu_5
     },
     {
-        menu_name: "Pure Veg",
+        menu_name: "Pasta",
         menu_image: menu_6
     },
     {
-        menu_name: "Pasta",
-        menu_image: menu_7
-    },
-    {
         menu_name: "Noodles",
-        menu_image: menu_8
-    }]
+        menu_image: menu_7
+    }
+]
 
 export const food_list = [
     {
         _id: "1",
-        name: "Greek salad",
+        name: "Caesar Salad",
         image: food_1,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 16,
+        description: "Crisp romaine lettuce tossed with creamy Caesar dressing, parmesan cheese, and crunchy croutons",
         category: "Salad"
     },
     {
         _id: "2",
-        name: "Veg salad",
+        name: "Veg Salad",
         image: food_2,
-        price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 12,
+        description: "Fresh mixed vegetables with a light vinaigrette dressing, perfect for a healthy meal",
         category: "Salad"
-    }, {
+    },
+    {
         _id: "3",
-        name: "Clover Salad",
+        name: "Rice Salad",
         image: food_3,
         price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Wholesome rice mixed with colorful vegetables, herbs, and a zesty lemon dressing",
         category: "Salad"
-    }, {
+    },
+    {
         _id: "4",
         name: "Chicken Salad",
         image: food_4,
-        price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Salad"
-    }, {
-        _id: "5",
-        name: "Lasagna Rolls",
-        image: food_5,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "6",
-        name: "Peri Peri Rolls",
-        image: food_6,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
-        _id: "7",
-        name: "Chicken Rolls",
-        image: food_7,
         price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
+        description: "Grilled chicken breast served on a bed of fresh greens with your choice of dressing",
+        category: "Salad"
+    },
+    {
+        _id: "5",
+        name: "Pizza Seafood",
+        image: food_5,
+        price: 25,
+        description: "Delicious pizza topped with fresh shrimp, calamari, and seafood mix on a crispy crust",
+        category: "Pizza"
+    },
+    {
+        _id: "6",
+        name: "Pizza Neptune",
+        image: food_6,
+        price: 17.5,
+        description: "Classic Italian pizza with tuna, olives, capers, and mozzarella cheese",
+        category: "Pizza"
+    },
+    {
+        _id: "7",
+        name: "Pizza Pepperoni",
+        image: food_7,
+        price: 17.5,
+        description: "Traditional pepperoni pizza with generous portions of spicy pepperoni and melted cheese",
+        category: "Pizza"
+    },
+    {
         _id: "8",
-        name: "Veg Rolls",
+        name: "Pizza Veggie",
         image: food_8,
         price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Rolls"
-    }, {
+        description: "Garden-fresh vegetables including bell peppers, mushrooms, onions, and tomatoes on a cheesy base",
+        category: "Pizza"
+    },
+    {
         _id: "9",
-        name: "Ripple Ice Cream",
+        name: "Chocolate Fondant",
         image: food_9,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 9,
+        description: "Warm chocolate lava cake with a gooey molten center, served with vanilla ice cream",
         category: "Deserts"
-    }, {
+    },
+    {
         _id: "10",
         name: "Fruit Ice Cream",
         image: food_10,
-        price: 22,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 5.5,
+        description: "Refreshing fruit-flavored ice cream made with real fruit pieces and natural ingredients",
         category: "Deserts"
-    }, {
+    },
+    {
         _id: "11",
         name: "Jar Ice Cream",
         image: food_11,
-        price: 10,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 8,
+        description: "Premium ice cream served in a jar with layers of toppings, cookies, and sauce",
         category: "Deserts"
-    }, {
+    },
+    {
         _id: "12",
         name: "Vanilla Ice Cream",
         image: food_12,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 5,
+        description: "Classic creamy vanilla ice cream made with Madagascar vanilla beans",
         category: "Deserts"
     },
     {
         _id: "13",
         name: "Chicken Sandwich",
         image: food_13,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 8,
+        description: "Juicy grilled chicken breast with fresh lettuce, tomatoes, and mayo on toasted bread",
         category: "Sandwich"
     },
     {
         _id: "14",
-        name: "Vegan Sandwich",
+        name: "Tacos",
         image: food_14,
-        price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 10,
+        description: "Soft tortillas filled with seasoned meat, fresh salsa, lettuce, and sour cream",
         category: "Sandwich"
-    }, {
+    },
+    {
         _id: "15",
-        name: "Grilled Sandwich",
+        name: "Chapati",
         image: food_15,
-        price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 6,
+        description: "Traditional flatbread sandwich filled with spiced vegetables and savory sauces",
         category: "Sandwich"
-    }, {
+    },
+    {
         _id: "16",
-        name: "Bread Sandwich",
+        name: "Mlawi",
         image: food_16,
-        price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
+        price: 8,
+        description: "Tunisian flatbread sandwich stuffed with tuna, harissa, olives, and capers",
         category: "Sandwich"
-    }, {
+    },
+    {
         _id: "17",
-        name: "Cup Cake",
+        name: "Cupcake",
         image: food_17,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
+        price: 5,
+        description: "Moist and fluffy cupcake topped with creamy frosting and decorative sprinkles",
+        category: "Deserts"
+    },
+    {
         _id: "18",
         name: "Vegan Cake",
         image: food_18,
-        price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
+        price: 9,
+        description: "Delicious plant-based cake made without dairy or eggs, rich in flavor and texture",
+        category: "Deserts"
+    },
+    {
         _id: "19",
         name: "Butterscotch Cake",
         image: food_19,
-        price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
+        price: 40,
+        description: "Decadent multi-layered butterscotch cake with caramel frosting and crunchy toffee bits",
+        category: "Deserts"
+    },
+    {
         _id: "20",
         name: "Sliced Cake",
         image: food_20,
-        price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Cake"
-    }, {
+        price: 11,
+        description: "A generous slice of our signature layered cake with buttercream frosting",
+        category: "Deserts"
+    },
+    {
         _id: "21",
-        name: "Garlic Mushroom ",
+        name: "Ham Burger",
         image: food_21,
-        price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
+        price: 17,
+        description: "Juicy beef patty topped with ham, melted cheese, lettuce, tomato, and special sauce on a toasted bun",
+        category: "Burgers"
+    },
+    {
         _id: "22",
-        name: "Fried Cauliflower",
+        name: "Chicken Burger",
         image: food_22,
-        price: 22,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
+        price: 16.5,
+        description: "Crispy or grilled chicken breast with fresh lettuce, pickles, and creamy mayo on a soft bun",
+        category: "Burgers"
+    },
+    {
         _id: "23",
-        name: "Mix Veg Pulao",
+        name: "Cheese Burger",
         image: food_23,
-        price: 10,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
-    }, {
+        price: 16,
+        description: "Classic beef burger loaded with melted cheddar cheese, onions, pickles, and house sauce",
+        category: "Burgers"
+    },
+    {
         _id: "24",
-        name: "Rice Zucchini",
+        name: "Veggie Burger",
         image: food_24,
         price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
-        category: "Pure Veg"
+        description: "Plant-based patty with grilled vegetables, avocado, and tangy sauce on a whole wheat bun",
+        category: "Burgers"
     },
     {
         _id: "25",
         name: "Cheese Pasta",
         image: food_25,
         price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Creamy pasta tossed in a rich four-cheese sauce with parmesan and mozzarella",
         category: "Pasta"
     },
     {
@@ -304,49 +320,55 @@ export const food_list = [
         name: "Tomato Pasta",
         image: food_26,
         price: 18,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Al dente pasta in a homemade tomato basil sauce with fresh herbs",
         category: "Pasta"
-    }, {
+    },
+    {
         _id: "27",
         name: "Creamy Pasta",
         image: food_27,
         price: 16,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Smooth and velvety Alfredo pasta with cream, butter, and parmesan cheese",
         category: "Pasta"
-    }, {
+    },
+    {
         _id: "28",
         name: "Chicken Pasta",
         image: food_28,
         price: 24,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Tender chicken pieces with pasta in a rich creamy sauce with vegetables",
         category: "Pasta"
-    }, {
+    },
+    {
         _id: "29",
-        name: "Buttter Noodles",
+        name: "Butter Noodles",
         image: food_29,
         price: 14,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Simple yet delicious noodles tossed in butter with garlic and fresh herbs",
         category: "Noodles"
-    }, {
+    },
+    {
         _id: "30",
         name: "Veg Noodles",
         image: food_30,
         price: 12,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Stir-fried noodles with colorful vegetables in savory soy-based sauce",
         category: "Noodles"
-    }, {
+    },
+    {
         _id: "31",
         name: "Somen Noodles",
         image: food_31,
         price: 20,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Delicate Japanese wheat noodles served cold with dipping sauce and toppings",
         category: "Noodles"
-    }, {
+    },
+    {
         _id: "32",
         name: "Cooked Noodles",
         image: food_32,
         price: 15,
-        description: "Food provides essential nutrients for overall health and well-being",
+        description: "Classic Asian-style noodles with vegetables and your choice of protein",
         category: "Noodles"
     }
 ]

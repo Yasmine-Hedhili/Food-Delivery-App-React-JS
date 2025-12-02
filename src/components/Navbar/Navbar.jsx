@@ -2,19 +2,33 @@ import React, { useContext, useState } from "react";
 import { StoreContext } from "../../context/StoreContext";
 import "./Navbar.css";
 import { assets } from "../../assets/assets";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const Navbar = ({ setShowLogin }) => {
   const { getTotalQuantity } = useContext(StoreContext);
   const totalQuantity = getTotalQuantity();
 
   const [menu, setMenu] = useState("home");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [showSearch, setShowSearch] = useState(false);
+
+  const navigate = useNavigate();
+
+  const handleSearch = (e) => {
+    e.preventDefault();
+    if (searchQuery.trim() !== "") {
+      navigate(`/search?query=${searchQuery}`);
+      setSearchQuery("");
+      setShowSearch(false);
+    }
+  };
 
   return (
     <div className="navbar">
-      <Link to="/">
-        <img src={assets.logo} alt="logo" className="logo" />
+      <Link to="/" className="logo-text">
+        EatGo
       </Link>
+
       <ul className="navbar-menu">
         <Link
           to="/"
@@ -45,8 +59,30 @@ const Navbar = ({ setShowLogin }) => {
           Contact Us
         </a>
       </ul>
+
       <div className="navbar-right">
-        <img src={assets.search_icon} alt="search_icon" />
+        {/* Search Icon */}
+        <div className="search-wrapper">
+          <img
+            src={assets.search_icon}
+            alt="search_icon"
+            onClick={() => setShowSearch(!showSearch)}
+            style={{ cursor: "pointer" }}
+          />
+          {showSearch && (
+            <form onSubmit={handleSearch} className="search-form">
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search..."
+              />
+              <button type="submit">Go</button>
+            </form>
+          )}
+        </div>
+
+        {/* Cart Icon */}
         <div className="navbar-basket-icon">
           <Link to="/cart">
             <img src={assets.basket_icon} alt="basket_icon" />
@@ -55,6 +91,8 @@ const Navbar = ({ setShowLogin }) => {
             <p>{totalQuantity}</p>
           </div>
         </div>
+
+        {/* Login Button */}
         <button onClick={() => setShowLogin(true)}>Sign in</button>
       </div>
     </div>

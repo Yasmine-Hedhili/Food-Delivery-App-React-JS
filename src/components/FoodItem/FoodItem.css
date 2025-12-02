@@ -13,7 +13,7 @@
 
 .food-item-img {
   width: 100%;
-  height: 100%;
+  height: 250px;
   object-fit: cover;
   border-radius: 16px 16px 0px 0px;
   transition: transform 0.5s ease;
@@ -23,6 +23,7 @@
   position: relative;
   overflow: hidden;
   border-radius: 16px 16px 0 0;
+  height: 250px;
 }
 
 .food-item:hover .food-item-img {

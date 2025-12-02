@@ -9,12 +9,10 @@ const Footer = () => {
     <footer id="footer">
       <div className="footer-content">
         <div className="footer-content-left">
-          <img src={assets.logo} alt="logo" />
+        <div className="logo-text">EatGo</div>
           <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit
-            ratione fugiat vitae quisquam dolores sint id, nisi veniam
-            repellendus. Tempore, expedita. At praesentium deserunt minima!
-            Porro iste beatae maxime voluptatem?
+          Our platform provides a simple and seamless experience, 
+          allowing users to browse a variety of menus, choose their favorite dishes, and place orders with ease
           </p>
           <div className="footer-social-icons">
             <a href="https://www.facebook.com">
@@ -40,13 +38,13 @@ const Footer = () => {
         <div className="footer-content-right">
           <h2>GET IN TOUCH</h2>
           <ul>
-            <li>+1-123-456-7890</li>
-            <li>contact@tomato.com</li>
+            <li>+216-23569010</li>
+            <li>contact@EatGo.com</li>
           </ul>
         </div>
       </div>
       <hr />
-      <p className="footer-copyright">Copyright 2024 © Tomato.com</p>
+      <p className="footer-copyright">Copyright 2025 ©EatGo.com</p>
     </footer>
   );
 };
